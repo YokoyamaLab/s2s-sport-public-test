@@ -5,3 +5,5 @@ Teamホームの「USBでDeviceを導入」でtrackerのPublisher Moduleを選�
 ## 採用版の確認
 
 公開カタログとS2Sの採用一覧を開き、Sport、版、元コミットを照合します。実機によるWi-Fi WSSの受入結果は基盤側の採用PRで確認します。
+
+[観測の経路](route.md)
